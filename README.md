@@ -1,6 +1,6 @@
 # String Utils
 
-A tiny collection of string helper functions, used to practise making my fisrt
+A tiny collection of string helper functions, used to practise making my first
 pull request on GitHub.
 
 ## Functions
